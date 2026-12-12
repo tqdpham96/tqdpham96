@@ -1,6 +1,12 @@
 ### Hi, I'm Thinh 👋
 
-Greetings, fellow builders! 🛠️ I'm Dr. Thinh, holding a PhD in AI, Mathematics, and Blockchain. Armed with over 10 years of hands-on experience in crafting innovative blockchain and AI products, I currently serve as a Chief Technology Officer at a prominent Fintech Quant Data company in Germany. I am a firm believer in the power of sharing knowledge as a catalyst for learning and growth. Let's collaboratively expand the horizons of the dev community together! 🚀
+Greetings, fellow builders! 🛠️
+
+I'm an AI researcher, engineer, and technology leader with a PhD and a background spanning artificial intelligence, applied mathematics, and stochastic processes.
+
+I currently lead AI initiatives at a major bank, focusing on building and scaling intelligent systems that solve real-world problems. Previously, I worked across banking, fintech, and blockchain in Europe and Australia, bridging the gap between research and real-world applications. 🚀
+
+Beyond technology, I co-founded the [Albrecht Fund](https://albrechtfund.org/), an educational initiative dedicated to empowering underprivileged students through free and accessible education. I believe in open knowledge, intellectual curiosity, continuous learning, and building things that genuinely matter.
 
 <br/>
 
